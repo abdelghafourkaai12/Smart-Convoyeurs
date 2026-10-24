@@ -1,0 +1,7 @@
+.env
+*.tar
+*.xlsx
+*.csv
+node_modules/
+dist/
+*.log
