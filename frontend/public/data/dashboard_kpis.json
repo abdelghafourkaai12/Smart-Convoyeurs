@@ -1,0 +1,99 @@
+{
+ "totalArrets": 900,
+ "dureeTotaleHeures": 1824.2,
+ "dureeMoyenneMin": 121.6,
+ "periode": {
+  "debut": "2025-01-01",
+  "fin": "2025-12-31"
+ },
+ "repartitionParType": {
+  "Exploitation": 187,
+  "Corrective": 352,
+  "Externe": 179,
+  "Preventif": 182,
+  "NonApplicable": 0
+ },
+ "top10Causes": {
+  "Bourrage de goulotte": 103,
+  "Graissage planifié": 100,
+  "Rouleau défectueux": 93,
+  "Panne moteur": 92,
+  "Coupure électrique": 92,
+  "Déport de bande": 89,
+  "Pluie forte": 87,
+  "Changement de produit": 84,
+  "Inspection de bande": 82,
+  "Capteur défaillant": 78
+ },
+ "repartitionParNature": {
+  "ELEC": 92,
+  "EP": 187,
+  "PREV": 182,
+  "Mauvais temps": 87,
+  "MEC": 182,
+  "INST": 78,
+  "Réseau": 92
+ },
+ "evolutionMensuelle": [
+  {
+   "Mois": "2025-01",
+   "totalArrets": 75,
+   "dureeTotale": 9002
+  },
+  {
+   "Mois": "2025-02",
+   "totalArrets": 81,
+   "dureeTotale": 10261
+  },
+  {
+   "Mois": "2025-03",
+   "totalArrets": 92,
+   "dureeTotale": 10652
+  },
+  {
+   "Mois": "2025-04",
+   "totalArrets": 77,
+   "dureeTotale": 10225
+  },
+  {
+   "Mois": "2025-05",
+   "totalArrets": 65,
+   "dureeTotale": 7270
+  },
+  {
+   "Mois": "2025-06",
+   "totalArrets": 67,
+   "dureeTotale": 9323
+  },
+  {
+   "Mois": "2025-07",
+   "totalArrets": 80,
+   "dureeTotale": 9911
+  },
+  {
+   "Mois": "2025-08",
+   "totalArrets": 75,
+   "dureeTotale": 8966
+  },
+  {
+   "Mois": "2025-09",
+   "totalArrets": 94,
+   "dureeTotale": 10609
+  },
+  {
+   "Mois": "2025-10",
+   "totalArrets": 60,
+   "dureeTotale": 6738
+  },
+  {
+   "Mois": "2025-11",
+   "totalArrets": 60,
+   "dureeTotale": 7804
+  },
+  {
+   "Mois": "2025-12",
+   "totalArrets": 74,
+   "dureeTotale": 8689
+  }
+ ]
+}
