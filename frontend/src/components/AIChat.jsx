@@ -37,7 +37,7 @@ function AIChat() {
 
     try {
       const response = await fetch(
-        "http://localhost:3000/ai/chat",
+        "http://localhost:3000/api/ai/chat",
         {
           method: "POST",
           headers: {

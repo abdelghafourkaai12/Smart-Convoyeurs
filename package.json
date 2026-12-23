@@ -1,8 +1,8 @@
 {
-  "name": "convoyeur-backend",
+  "name": "backend",
   "version": "0.0.1",
-  "description": "API NestJS pour le suivi des arrêts de convoyeurs",
-  "author": "abdelghafour.kaaious",
+  "description": "",
+  "author": "",
   "private": true,
   "license": "UNLICENSED",
   "scripts": {

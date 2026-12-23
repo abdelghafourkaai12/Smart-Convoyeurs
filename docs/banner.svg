@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" font-family="Segoe UI,Arial,sans-serif">
 <style>.belt{stroke-dasharray:18 14;animation:m 1s linear infinite}.box{animation:r 7s linear infinite}.b2{animation-delay:-2.33s}.b3{animation-delay:-4.66s}
 @keyframes m{to{stroke-dashoffset:-32}}@keyframes r{from{transform:translateX(0)}to{transform:translateX(1000px)}}</style>
-<rect width="1200" height="300" rx="22" fill="#0f172a"/>
-<text x="60" y="90" font-size="52" font-weight="700" fill="#fff">Smart <tspan fill="#22c55e">Convoyeurs</tspan></text>
+<rect width="1200" height="300" rx="22" fill="#14141f"/>
+<text x="60" y="90" font-size="52" font-weight="700" fill="#fff">Smart <tspan fill="#f97316">Convoyeurs</tspan></text>
 <text x="62" y="130" font-size="22" fill="#cbd5e1">Suivi des arrêts · Maintenance prédictive · Météo en direct</text>
 <g fill="#facc15"><rect class="box" x="80" y="185" width="50" height="38" rx="5"/><rect class="box b2" x="80" y="185" width="50" height="38" rx="5"/><rect class="box b3" x="80" y="185" width="50" height="38" rx="5"/></g>
 <rect x="60" y="225" width="1080" height="36" rx="18" fill="none" stroke="#475569" stroke-width="5"/>
-<path class="belt" d="M78 227H1122" stroke="#22c55e" stroke-width="5" fill="none"/>
+<path class="belt" d="M78 227H1122" stroke="#f97316" stroke-width="5" fill="none"/>
 <g fill="#94a3b8"><circle cx="80" cy="243" r="11"/><circle cx="420" cy="243" r="11"/><circle cx="780" cy="243" r="11"/><circle cx="1120" cy="243" r="11"/></g>
-</svg>
+<style>.g{transform-origin:1090px 75px;animation:s 8s linear infinite}@keyframes s{to{transform:rotate(360deg)}}.l{animation:p 1.4s ease-in-out infinite}@keyframes p{50%{opacity:.2}}</style><circle class="g" cx="1090" cy="75" r="34" fill="none" stroke="#f97316" stroke-width="12" stroke-dasharray="11 6.8"/><circle class="l" cx="1000" cy="75" r="9" fill="#22c55e"/></svg>

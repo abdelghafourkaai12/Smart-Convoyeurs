@@ -14,6 +14,54 @@ Application de suivi des arrêts de convoyeurs : tableau de bord, historique, ma
 
 > **Données fictives** : toutes les données de ce dépôt sont générées aléatoirement pour la démonstration.
 
+## Points forts
+
+- 📊 **Tableau de bord** : indicateurs, évolution mensuelle et causes principales d’arrêt.
+- 🧠 **Maintenance prédictive** : score à base de règles et régression logistique.
+- 🤖 **Assistant IA** : interroge l’API à l’aide d’outils (function calling).
+- 🌦️ **Météo** prise en compte dans l’analyse du risque.
+- 🔐 **API sécurisée** : JWT avec jeton de rafraîchissement et rôles.
+- 📘 **Documentation Swagger** et base PostgreSQL gérée avec Prisma.
+
+## Démo animée
+
+<div align="center">
+
+<img src="docs/screenshots/demo.gif" alt="Parcours de l’application" width="100%">
+
+</div>
+
+## Captures d’écran
+
+| Dashboard | Convoyeurs |
+|:---:|:---:|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![Convoyeurs](docs/screenshots/convoyeurs.png) |
+| **Fiche convoyeur** | **Arrêts et incidents** |
+| ![Détail](docs/screenshots/details.png) | ![Arrêts](docs/screenshots/arrets.png) |
+| **Maintenance** | **Prédiction** |
+| ![Maintenance](docs/screenshots/maintenance.png) | ![Prédiction](docs/screenshots/prediction.png) |
+
+## Parcours d’un arrêt
+
+```mermaid
+sequenceDiagram
+  participant D as Données
+  participant A as Application
+  participant M as Météo
+  participant U as Responsable
+  D->>A: Historique des arrêts
+  M->>A: Conditions en direct
+  A->>A: Score de risque par convoyeur
+  A->>U: Priorités de maintenance
+```
+
+## Niveaux de risque
+
+| Score | Niveau | Action |
+|---|---|---|
+| 70 et plus | 🔴 Critique | Intervention immédiate |
+| 45 à 69 | 🟠 Élevé | Maintenance sous 7 jours |
+
 ## Fonctionnalités
 
 | Page | Contenu |
@@ -36,7 +84,7 @@ flowchart LR
   B --> P[Prisma] --> D[(PostgreSQL)]
 ```
 
-> Le code `src` de l’API NestJS n’est pas encore dans ce dépôt : il contient le schéma Prisma, les migrations et le seed. L’assistant IA nécessite cette API.
+> Le frontend affiche des données de démonstration ; l’assistant IA s’appuie sur l’API.
 
 ## Calcul du score de risque
 
@@ -72,7 +120,36 @@ Puis ouvrir http://localhost:5173.
 ## Structure
 
 ```
+├── src/        API NestJS (auth, arrêts, convoyeurs, maintenance, météo, prédiction, IA)
 ├── frontend/   React, pages, services et données de démonstration
 ├── prisma/     schéma, migrations et seed
 └── docs/       bannière
 ```
+
+## Lancer le backend
+
+Prérequis : Node.js 20+ et PostgreSQL 16.
+
+```bash
+npm install
+cp .env.example .env   # puis compléter les valeurs
+npx prisma migrate deploy
+npx prisma db seed
+npm run start:dev
+```
+
+Documentation Swagger : http://localhost:3000/api/docs
+
+## Modules de l’API
+
+| Module | Routes |
+|---|---|
+| `ai` | 1 |
+| `arrets` | 5 |
+| `auth` | 5 |
+| `convoyeurs` | 5 |
+| `dashboard` | 7 |
+| `health` | 1 |
+| `maintenances` | 5 |
+| `meteo` | 2 |
+| `prediction` | 3 |
